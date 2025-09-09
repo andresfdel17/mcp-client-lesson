@@ -1,0 +1,16 @@
+{
+    "mcpServers": {
+      "everything": {
+        "command": "npx",
+        "args": ["@modelcontextprotocol/server-everything"],
+        "env": {
+          "hello": "Hello MCP!"
+        }
+      },
+      "server-lesson": {
+        "command": "node",
+        "args": ["../mcp-server-lesson/dist/Server.js"],
+        "env": {}
+      }
+    }
+  }
